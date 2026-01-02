@@ -147,6 +147,8 @@ Keep an eye on the machine during this entire process, it may be tempting to wal
 
 ## Uploading to Maslow
 
+Once you have  gcode that you want to use to cut something, you will use the "upload" button on the right side of the maslow web interface. That willtrigger a dialog box for selecting a file on whatever computer/tablet you're using. Navigate to the gcode file you want to send to the Maslow, and select it. (There are other ways of doing this, but this is the easiest.) Depending on how your home network is set up, the computer you use to design or download a project and generate g-code may not be the one you use in your shop to control the Maslow, but that's OK. The Maslow's built-in web server can deliver multiple windows. (The contents of those windows won't be synchronized, but file you upload will be visible from whatever computer you're using, as long as it's got a browser window open to the Maslow.
+
 ## Move the machine around
 
 ## Define home position
